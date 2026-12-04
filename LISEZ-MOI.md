@@ -25,3 +25,7 @@ qui permet de tout modifier et de **publier en un clic**.
 Le contenu est rédigé en **français** (source unique). Sur le livret en ligne,
 les **drapeaux** en haut à droite traduisent la page à la volée
 (anglais, espagnol, allemand, italien).
+
+## Adresse en ligne
+
+https://l-horizon.logementsparay.fr

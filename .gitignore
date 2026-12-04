@@ -5,3 +5,6 @@ Thumbs.db
 .env
 _build/
 __dump.js
+
+# Local Netlify folder
+.netlify
